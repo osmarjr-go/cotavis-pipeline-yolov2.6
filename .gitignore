@@ -1,0 +1,19 @@
+# Ambientes Python (recriados localmente com os requirements, não vão pro git)
+.venv/
+.venv_paddleocr/
+__pycache__/
+*.pyc
+
+# Pesos dos modelos YOLO (arquivos grandes, não cabem no limite do GitHub
+# sem Git LFS — cada integrante copia os .pt localmente em modelos\, como
+# o README já explica)
+modelos/*.pt
+modelos/YOLO*.pt
+
+# Saída/resultados gerados ao rodar o pipeline (não é código-fonte)
+saida/
+resultados/
+*.log
+
+# Variáveis de ambiente locais (chaves, caminhos de máquina)
+.env

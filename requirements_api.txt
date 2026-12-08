@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pillow
+httpx   # apenas para testes
+
+# Ambiente do YOLO (.venv), classificador de metro: scikit-learn scikit-image joblib (mesma versao do treino)

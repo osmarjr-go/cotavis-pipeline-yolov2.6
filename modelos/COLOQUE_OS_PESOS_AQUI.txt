@@ -1,0 +1,4 @@
+YOLO11n.pt = best.pt de YOLO11n_V3_150ep
+YOLO11s.pt = best.pt de YOLO11s_V3_150ep
+YOLO26n.pt = best.pt de YOLO26n_V3_150ep
+Nao use pesos genericos. Copie, nao mova os arquivos originais.
